@@ -1,0 +1,314 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body {
+margin: 0;
+background-color: black;
+color: aliceblue;
+overflow-x: hidden;
+}
+.app{
+    min-height: 100vh;
+    padding: 16px;
+    background-color: black;
+}
+#tdy{
+    
+    display:flex;
+    position:absolute;
+    left:2cm; 
+    font-size: 30px;
+    font-family: 'Great Vibes', cursive;
+    text-decoration-skip-ink: auto;
+}
+#unitbtn{
+    padding: 7px;
+    background-color: rgb(162, 177, 243);
+    align-items: center;
+    border-color:1px solid whitesmoke;
+    font-size: 20px;
+    width: 90px;
+    height: 35px;
+-webkit-text-fill-color: rgb(21, 20, 20);
+   border-radius: 10px;
+   position: absolute;
+   right: 4.5cm;
+   top: 3cm;
+}
+#searchbtn{
+    padding: 7px;
+    background-color: blue;
+    align-items: center;
+    border-color:1px solid whitesmoke;
+    font-size: 20px;
+    width: 100px;
+    height: 40px;
+-webkit-text-fill-color: white;
+   border-radius: 50px;
+}
+
+#cityinput{
+    flex: 1;
+border-radius: 5px;
+border:1px solid black;
+font-size: 20px;
+padding: 10px; 
+width: 600px;
+height:1cm; 
+margin-top: 30px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+    
+}
+.current-temp{
+    width:37cm;
+    height:10cm;
+margin-left: 1cm;
+position: relative;
+   background-image: linear-gradient(to right, rgb(20, 20, 145),rgb(35, 35, 148),rgb(70, 70, 221),rgb(57, 57, 253),rgb(37, 198, 239));
+    border-radius: 20px;
+    -webkit-text-fill-color: white;
+    
+}
+.current-temp[bg="sunny"]{background:linear-gradient(rgb(9, 195, 208),rgb(8, 211, 242),rgb(217, 223, 56));}
+.current-temp[bg="rainy"]{background:linear-gradient(to right,rgb(12, 33, 138),rgb(28, 28, 180),rgb(43, 144, 169));}
+    .current-temp[bg="storm"]{background:radial-gradient(to right,rgb(118, 118, 165),rgb(79, 79, 154),rgb(85, 85, 181))}
+        .current-temp[bg="snow"]{background:linear-gradient(to right ,rgb(169, 169, 226),rgb(107, 163, 222))}
+            .current-temp[bg="cloudy"]{background:linear-gradient(to right,rgb(62, 62, 114),rgb(105, 105, 202),rgb(126, 198, 230))}
+                .current-temp[bg="partly"]{background:linear-gradient(rgb(31, 133, 173),rgb(113, 194, 214));}
+                
+     #wea{
+color:antiquewhite;
+ margin-top:0.01cm; 
+position:relative;
+left:  4cm;
+}
+#leftbtn{
+    width: 1cm;
+    height: 1cm;
+    background-color:white;
+    border-radius: 50px;
+    position: relative;
+    bottom: 6cm;
+    left: 2cm;
+    font-size: 20px;
+
+}
+#rightbtn{
+    width: 1cm;
+    height: 1cm;
+    background-color:white;
+    border-radius: 50px;
+    position: relative;
+     bottom: 6cm;
+    left: 35cm;
+    font-size: 20px;
+}
+#rightbtn:hover,#leftbtn:hover{
+    background-color: rgb(205, 166, 150);
+}
+#place{
+    font-family:helvetica;
+    position:absolute;
+    top: 2cm;
+    left: 8cm;
+    font-size: 30px;
+
+    
+}
+#date{
+    font-family:'Times New Roman', Times, serif;
+    position: absolute;
+    top:3.5cm;
+    left: 8cm;
+    font-size: 20px;
+}
+#emoji{
+    font-family:arial;
+    font-size: 80px;
+    position: absolute;
+    display: flex;
+    left: 22cm;
+    top: 0.5cm;
+}
+
+#temp{
+    font-family:calibri;
+    font-size: 60px;
+    position: absolute;
+    display: flex;
+    left: 25cm;
+top: 1cm;
+    
+
+}
+#condition{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 40px;
+    position: absolute;
+display: flex;
+    left: 25cm;
+top: 3cm;
+}
+#feels{
+    font-family:cursive;
+    font-size: 20px;
+    position: absolute;
+display: flex;
+    left: 10cm;
+top: 6.5cm;
+}
+#humidity{
+    font-family:cursive;
+    font-size: 20px;
+    position: absolute;
+display: flex;
+    left: 17cm;
+top: 6.5cm;
+}
+#rise{
+    font-family:cursive;
+    font-size: 20px;
+    position: absolute;
+display: flex;
+    left: 23cm;
+top: 6.5cm;
+}
+#set{
+    font-family:cursive;
+    font-size: 20px;
+    position: absolute;
+display: flex;
+    left: 23cm;
+top: 7.5cm;
+}
+#line{
+    position:absolute; 
+    left:8cm;
+    top: 5.5cm;
+}
+.forecast{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 1cm;
+}
+.day-box{ /*day and box*/
+    width: 120px;
+    height: 4.5cm;
+    padding: 10px 6px;
+    text-align: center;
+    color: aliceblue;
+    margin: 0px 18px;
+    font-size:35px ;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background:linear-gradient(rgb(30, 69, 199),rgb(39, 168, 203));
+    border-radius: 16px;
+    box-shadow: white;
+    cursor: pointer;
+    border-style: double;
+    border-color:1px whitesmoke;
+}
+.day-box p{     /*temp*/
+    padding-top: 0.5cm;
+    margin: 0 0 6px;
+    font-size: 22px !important;
+}
+.day-box.active{
+    outline: 3px solid rgb(6, 205, 250);
+}
+.day-box:hover{
+   transform: scale(1.1);
+ box-shadow: rgb(125, 204, 196); 
+}
+
+     @media (max-width: 600px) {
+
+  html, body { overflow-x: hidden; }
+
+  body > div {
+    height: auto !important;
+    padding: 10px;
+    text-align: center;
+  }
+
+  #cityinput {
+    width: 65% !important;
+    font-size: 16px;
+  }
+
+  .current-temp {
+    width: auto;
+    height: auto;
+    margin: 15px 0;
+    padding: 15px;
+  }
+
+  .current-temp p {
+    position: static !important;
+    display: block;
+    margin: 8px 0;
+    text-align: center;
+  }
+
+  .current-temp p[style] { display: none; }
+
+  #place { font-size: 22px; }
+  #temp 
+  {
+     font-size: 45px;
+
+}
+#unitbtn{
+    position: absolute;
+    left: 4cm;
+    top: 8cm;
+    
+}
+  #condition { font-size: 28px; }
+  #emoji { font-size: 60px; }
+
+   
+#leftbtn,#rightbtn {
+    position: static !important;
+  }
+  
+
+  
+  .forecast {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: 4px;
+    overflow-x: auto;
+    padding-bottom: 1.5cm;
+
+  }
+  .day-box {
+  
+    height:auto;
+    font-size: 28px;
+
+    text-align: center;
+    
+     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+  .day-box p{
+    font-size: 16px !important;
+  }
+  #wea{
+    position: static !important;
+    font-size: 20 px !important;
+    text-align: center;
+  }
+  #tdy{
+position: static !important;
+    font-size: 20 px !important;
+    text-align: center;
+    margin: 0%;    
+
+  }
+}
