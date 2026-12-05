@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    
+<link rel="stylesheet" href="week 3-style.css">
+<script src="week 3-script.js"></script>
+
+</head><body>
+  
+<div class="app"><p id="tdy">🌤️Today's Weather</p>
+    <center><form id="searchform">
+        <p id="typesomething" ></p>
+    <input type="text" id="cityinput" placeholder="🔎Search for a City">
+    <button type ="submit" id="searchbtn">Search</button>
+<p id="status"></p>
+</form>
+</center>
+
+    <div class="current-temp" >
+        
+    <center><h1 style="padding-top:1cm ;" >Weather Report</h1></center>
+    
+        <p id="place"></p>
+<p id="date"></p>
+<p id="emoji"></p>   
+<p id="temp"></p>
+<p id="condition"> </p>
+<button  type="button" id="unitbtn">To °F</button>
+<p id="line">_____________________________________________________________________________________________________________</p>
+<p id="feels"> </p>
+<p id="humidity"></p>
+<p id="rise"></p>
+<p id="set"></p>
+    </div>
+    
+    <button onclick="nextDay()" id="rightbtn">></button>
+        <button onclick="previousDay()" id="leftbtn"><</button>
+        <h2 id="wea">❄️7 Days Weather Forecast❄️</h2>
+    <div class="forecast">
+        
+
+</div>
+</div>
+
+</body>
+</html>
