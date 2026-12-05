@@ -29,9 +29,9 @@ Working on this project during my internship at Skillme helped me:
 
 This project is not just an assignment for me, but a valuable beginning to my learning journey as a developer. 🚀
 
-## 🙏 Acknowledgment
+## 1st internship 
 
-Grateful to **Skillme** for providing this opportunity, guidance, and a platform to learn, explore, and grow as a beginner.
+Grateful to **Skillme** for providing this opportunity and a platform to learn, explore, and grow as a beginner.
 
 ---
 
@@ -87,3 +87,27 @@ Enhance the Weather App by making the dashboard dynamic using JavaScript and int
 Successfully upgraded the Weather App from a static interface to a dynamic dashboard. This week helped me strengthen my JavaScript fundamentals, understand data-driven rendering, and prepare my project for future API integration.
 
 Another step forward in my web development journey! 🌱
+
+## Week 3 -Weatherapp🌦️
+
+This week, I learned how to connect my Weather Dashboard with a real API to fetch live weather data.
+
+I also made the application more interactive by adding error-handling features using JavaScript.
+
+✨ What I Added
+
+- Connected the application to the Open-Meteo API.
+- Added error messages when there is an internet connection issue.
+- Added validation to identify invalid city names or locations.
+- Improved interactivity by adding more JavaScript code.
+- Learned how to handle API responses and errors.
+
+📚 What I Learned
+
+- API integration
+- Fetching real-time weather data
+- JavaScript error handling
+- Handling invalid user inputs
+- Making web applications more dynamic and interactive
+
+Every week, I'm learning something new and improving my full-stack development skills! 🚀
