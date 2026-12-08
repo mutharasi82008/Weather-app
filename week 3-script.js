@@ -39,7 +39,7 @@ async function getCoordinates(city) {
 }
 async function getWeather(lat, lon) {
 
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,wind_speed_10m,relative_humidity_2m,apparent_temperature&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto`;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,weather_code,wind_speed_10m,relative_humidity_2m,apparent_temperature&daily=weather_code,temperature_2m_max,temperature_2m_min,relative_humidity_2m_mean,sunrise,sunset&timezone=auto`;
 
     const response = await fetch(url);
 
@@ -96,7 +96,7 @@ function convertWeatherData(data, city) {
                 temp: daily.temperature_2m_max[i],
                 condition: getCondition(daily.weather_code[i]),
                 feels: daily.temperature_2m_min[i],
-                humidity: 0,
+                humidity: daily.relative_humidity_2m_mean[i],
                 rise: getTime(daily.sunrise[i]),
                 set: getTime(daily.sunset[i])
             };
