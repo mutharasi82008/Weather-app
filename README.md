@@ -111,3 +111,76 @@ I also made the application more interactive by adding error-handling features u
 - Making web applications more dynamic and interactive
 
 Every week, I'm learning something new and improving my full-stack development skills! 🚀
+
+## 🌦️Week 4 Internship Project
+
+- Implemented Local Storage.
+- Managed favourite cities using JavaScript arrays.
+- Prevented duplicate entries.
+- Created dynamic favourite city buttons.
+- Improved mobile responsiveness using CSS media queries.
+- Enhanced keyboard accessibility.
+- Designed more to look more attractive
+- Added  3D effects to look more attractive
+
+## A Complete project for the weather app is ready
+
+A responsive Weather Dashboard that allows users to search for cities, check weather information, and save their favourite cities for quick access.
+
+## 🚀 Features
+
+- 🔍 Search weather by city name.
+- ❤️ Save favourite cities.
+- 💾 Store favourite cities using Local Storage.
+- ⚡ Load saved cities with one click.
+- ❌ Remove cities from favourites.
+- 🚫 Prevent duplicate cities.
+- 🌡️ Switch between temperature units.
+- 🔄 Remember the last searched city and selected unit.
+- 📱 Responsive design for mobile, tablet, and desktop.
+- ♿ Keyboard accessibility and visible focus styles.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Weather API
+- Local Storage
+- 
+## ⚙️ How to Use
+
+1. Open the Weather Dashboard.
+2. Enter a city name in the search bar.
+3. View the city's weather information.
+4. Click **Save City** to add it to your favourites.
+5. Click a saved city to view its weather instantly.
+6. Remove unwanted cities using the remove button.
+7. Your favourite cities and preferences are saved automatically.
+
+## 💾 Local Storage
+
+The application uses browser Local Storage to remember:
+
+- Favourite cities with their names and coordinates.
+- Last searched city.
+- Selected temperature unit.
+
+Your saved information remains available even after closing and reopening the browser.
+
+## 📱 Responsive Design
+
+The application is optimized for:
+- Desktop
+- Tablet
+- Mobile screens (375px and above)
+
+
+
+## 👨‍💻 Author
+
+**Mutharasi.J**
+
+⭐ Developed as part of my Internship – Week 4 Project.
+
+# Learning and growing day by day............
