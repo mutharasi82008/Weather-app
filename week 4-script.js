@@ -1,5 +1,5 @@
 const sampleWeather = {
-  city:"Chennai"
+ city: "Chennai"
 };
 function emptysearch(event){
   event.preventDefault();
@@ -56,7 +56,7 @@ function removefav(index){
 }
 function rendersaved(){
   const box=document.getElementById("saved");
-  //box.innerHTML="𝑺𝒂𝒗𝒆𝒅"
+  box.innerHTML="";
 savedcities.forEach(function(city,i){
   const chip=document.createElement("span");
   chip.className="chip";
@@ -207,7 +207,6 @@ async function searchWeather(city) {
         }
 await loadbylocation(location);
       }
-      
      catch (error) {
 
         console.error(error);
